@@ -47,6 +47,7 @@ As a personal touch, the mechanical keypress sound comes from an actual recordin
 | `index.html` | Main HTML structure, keyboard template, and interface components.                             |
 | `style.css`  | Keyboard appearance, keycap effects, color selectors, and responsive styles.                  |
 | `script.js`  | Keyboard generation, interactions, color customization, audio playback, and user preferences. |
+| `LICENSE`    | Defines the terms and conditions for using, modifying, and distributing the project.          |
 | `README.md`  | The README file you are currently reading 😉.                                                 |
 
 ## Installation & Usage
